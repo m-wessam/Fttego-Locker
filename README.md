@@ -1,1 +1,1 @@
-# DMS link and locker app link
+# Locker app link
